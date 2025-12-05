@@ -12,43 +12,44 @@
 
     <com.google.android.material.imageview.ShapeableImageView
         android:id="@+id/fondo"
-        android:layout_width="300dp"
-        android:layout_height="300dp"
-        android:src="@drawable/ff"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
         android:scaleType="centerCrop"
-        app:shapeAppearanceOverlay="@style/RoundedImage"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintVertical_bias="0.5" />
-
-    <EditText
-        android:id="@+id/etEmail"
-        android:layout_width="300dp"
-        android:layout_height="50dp"
-        android:hint="Email"
-        style="@style/CustomEditText"
+        android:src="@drawable/ff"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.504"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.267" />
+        app:layout_constraintVertical_bias="0.116"
+        app:shapeAppearanceOverlay="@style/RoundedImage" />
+
+    <EditText
+        android:id="@+id/etEmail"
+        style="@style/CustomEditText"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:hint="Email"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.495"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.453" />
 
     <EditText
         android:id="@+id/etPassword"
+        style="@style/CustomEditText"
         android:layout_width="300dp"
         android:layout_height="50dp"
         android:hint="Password"
-        style="@style/CustomEditText"
         android:inputType="textPassword"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.495"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.411" />
+        app:layout_constraintVertical_bias="0.565" />
 
     <Button
         android:id="@+id/btnLogin"
