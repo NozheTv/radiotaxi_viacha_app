@@ -8,46 +8,57 @@
     android:background="@drawable/fondo_gradiente"
     tools:context=".Selector">
 
-
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/fondo"
+        android:layout_width="167dp"
+        android:layout_height="171dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/ff"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.508"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.178"
+        app:shapeAppearanceOverlay="@style/RoundedImage" />
 
     <Button
         android:id="@+id/btnPedirViaje"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Pedir Viaje"
         android:background="@drawable/btn_gradient"
+        android:text="Pedir Viaje"
         app:backgroundTint="@null"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.265" />
+        app:layout_constraintVertical_bias="0.467" />
 
     <Button
         android:id="@+id/btnHistorial"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Historial de Viajes"
         android:background="@drawable/btn_gradient"
+        android:text="Historial de Viajes"
         app:backgroundTint="@null"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.498"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.433" />
+        app:layout_constraintVertical_bias="0.622" />
 
     <Button
         android:id="@+id/btnCerrarCesion"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Cerrar Sesion"
         android:background="@drawable/btn_gradient"
+        android:text="Cerrar Sesion"
         app:backgroundTint="@null"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.498"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.587" />
+        app:layout_constraintVertical_bias="0.78" />
 </androidx.constraintlayout.widget.ConstraintLayout>
